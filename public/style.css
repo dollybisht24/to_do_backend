@@ -98,11 +98,6 @@ body {
   animation: slideIn 0.3s ease-out;
 }
 
-.alert i {
-  font-size: 1.1rem;
-  flex-shrink: 0;
-}
-
 .alert-success {
   background-color: #d1fae5;
   color: #065f46;
@@ -313,14 +308,7 @@ body {
   font-size: 0.95rem;
 }
 
-.
-
-.empty-state i {
-  font-size: 3rem;
-  color: var(--primary-color);
-  margin-bottom: 15px;
-  display: block;
-}empty-state {
+.empty-state {
   padding: 40px 20px;
   text-align: center;
   color: var(--text-light);
